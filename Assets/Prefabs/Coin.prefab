@@ -2419,5 +2419,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 89e70ecabfdeb1f49a6ad1284567744c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  UI: {fileID: 0}
-  soundManager: {fileID: 0}
+  _value: 1
